@@ -29,7 +29,9 @@ export default function CompanyPage() {
       <h1 className="text-4xl font-bold text-gray-900">
         {company.name}
         </h1>
-        <p className="text-gray-500 mt-2">{company.website}</p>
+        <div className="mt-3 inline-block px-3 py-1 text-sm font-medium bg-green-100 text-green-700 rounded-full">
+            Thesis Match Score: 82%
+        </div>
       <p>{company.website}</p>
 
       <button
@@ -61,6 +63,29 @@ export default function CompanyPage() {
         <p className="text-sm text-gray-500">
         Enriched at: {data.timestamp}
         </p>
+        <div className="mt-10">
+            <h2 className="text-lg font-semibold mb-4">Signals Timeline</h2>
+
+            <div className="space-y-3">
+                <div className="p-4 bg-white rounded-lg shadow-sm border border-gray-200">
+                <p className="text-sm text-gray-800">
+                    🚀 Product-focused positioning on homepage
+                </p>
+                <p className="text-xs text-gray-500 mt-1">
+                    Detected from website content
+                </p>
+                </div>
+
+                <div className="p-4 bg-white rounded-lg shadow-sm border border-gray-200">
+                <p className="text-sm text-gray-800">
+                    📢 Active marketing copy present
+                </p>
+                <p className="text-xs text-gray-500 mt-1">
+                    Public website analysis
+                </p>
+                </div>
+            </div>
+            </div>
         </div>
       )}
     </div>
