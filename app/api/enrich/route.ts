@@ -10,10 +10,15 @@ export async function POST(req: Request) {
     const summary = html.slice(0, 300);
 
     return NextResponse.json({
-      summary: "Auto-generated preview from website content.",
-      keywords: ["AI", "Tech", "Startup", "Software"],
-      source: url,
-      timestamp: new Date().toISOString(),
+    summary: `Preview extracted from ${url}`,
+    keywords: ["AI", "Tech", "Startup", "Software"],
+    signals: [
+        "Public website detected",
+        "Marketing pages available",
+        "Company appears active"
+    ],
+    source: url,
+    timestamp: new Date().toISOString(),
     });
   } catch (err) {
     return NextResponse.json({ error: "Failed to fetch site" });
